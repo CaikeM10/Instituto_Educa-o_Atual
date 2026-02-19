@@ -2,7 +2,7 @@ import Image from "next/image";
 import { ChevronDown } from "lucide-react";
 
 const WHATSAPP_LINK =
-  "https://wa.me/5586981649233?text=Ol%C3%A1%2C%20gostaria%20de%20me%20inscrever%20no%20Processo%20Seletivo%20do%20Instituto%20de%20Educa%C3%A7%C3%A3o%20Atual.";
+  "https://wa.me/558681452770?text=Ol%C3%A1%2C%20gostaria%20de%20me%20inscrever%20no%20Processo%20Seletivo%20do%20Instituto%20de%20Educa%C3%A7%C3%A3o%20Atual.";
 
 export default function HeroSection() {
   return (

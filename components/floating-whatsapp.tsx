@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { X } from "lucide-react";
 
 const WHATSAPP_LINK =
-  "https://wa.me/5586981649233?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20o%20Processo%20Seletivo%20do%20Instituto%20de%20Educa%C3%A7%C3%A3o%20Atual.";
+  "https://wa.me/558681452770?text=Ol%C3%A1%2C%20tenho%20uma%20d%C3%BAvida%20sobre%20o%20Processo%20Seletivo%20do%20Instituto%20de%20Educa%C3%A7%C3%A3o%20Atual.";
 
 export default function FloatingWhatsApp() {
   const [showBubble, setShowBubble] = useState(false);

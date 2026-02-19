@@ -1,7 +1,7 @@
 import { GraduationCap, UserCheck, Award } from "lucide-react";
 
 const WHATSAPP_LINK =
-  "https://wa.me/5586981649233?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20sele%C3%A7%C3%A3o%20de%20professores%20e%20diretores%20qualificados.";
+  "https://wa.me/558681452770?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20sele%C3%A7%C3%A3o%20de%20professores%20e%20diretores%20qualificados.";
 
 export default function RecruitmentSection() {
   return (

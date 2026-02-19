@@ -61,7 +61,7 @@ export const metadata: Metadata = {
       "Inscrições abertas para o Processo Seletivo 2026. Seleção de professores e diretores com transparência e excelência educacional.",
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-image.webp",
         width: 1200,
         height: 630,
         alt: "Instituto de Educação Atual - Processo Seletivo 2026",
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     title: "Instituto de Educação Atual | Processo Seletivo 2026",
     description:
       "Inscrições abertas para o Processo Seletivo 2026. Professores e diretores para redes municipais.",
-    images: ["/og-image.png"],
+    images: ["/og-image.webp"],
   },
 
   icons: {
@@ -122,7 +122,7 @@ export default function RootLayout({
               },
               contactPoint: {
                 "@type": "ContactPoint",
-                telephone: "+55-86-98164-9233",
+                telephone: "+55-86-8145-2770",
                 contactType: "customer service",
                 areaServed: "BR",
                 availableLanguage: ["Portuguese"],

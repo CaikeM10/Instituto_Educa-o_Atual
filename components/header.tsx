@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 
 const WHATSAPP_LINK =
-  "https://wa.me/5586981649233?text=Ol%C3%A1%20vim%20atrav%C3%A9s%20do%20site%20e%20quero%20fazer%20minha%20inscri%C3%A7%C3%A3o%20no%20processo%20seletivo.";
+  "https://wa.me/558681452770?text=Ol%C3%A1%20vim%20atrav%C3%A9s%20do%20site%20e%20quero%20fazer%20minha%20inscri%C3%A7%C3%A3o%20no%20processo%20seletivo.";
 
 const navLinks = [
   { label: "Início", href: "#inicio" },
