@@ -78,9 +78,9 @@ export const metadata: Metadata = {
   },
 
   icons: {
-    icon: "/logo_1.png",
-    shortcut: "/logo_1.png",
-    apple: "/logo_1.png",
+    icon: "/logo_1fvc.png",
+    shortcut: "/logo_1fvc.png",
+    apple: "/logo_1fvc.png.",
   },
 };
 
