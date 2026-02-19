@@ -11,7 +11,7 @@ const navLinks = [
   { label: "Como Funciona", href: "#como-funciona" },
   { label: "Serviços", href: "#servicos" },
   { label: "Equipe", href: "#equipe" },
-  { label: "Organização", href: "#organizacao" },
+
   { label: "Cidades", href: "#cidades" },
 ];
 

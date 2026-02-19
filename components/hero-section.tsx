@@ -22,9 +22,9 @@ export default function HeroSection() {
           </span>
 
           <h1 className="font-heading text-2xl font-extrabold leading-tight text-primary-foreground sm:text-3xl md:text-4xl lg:text-5xl xl:text-[3.25rem]">
-            Inscrições Abertas para o{" "}
+            Inscrições Abertas para{" "}
             <span className="text-gold whitespace-nowrap">
-              PROCESSO SELETIVO 2026
+              O PROCESSO SELETIVO 2026
             </span>
           </h1>
 
